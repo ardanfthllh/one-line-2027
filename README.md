@@ -10,7 +10,7 @@ Entry for the make.fun Mini **"One Line, 2027"** ($2, winner takes all).
 
 > In 2027, my toaster will file a complaint about my bread choices, and honestly, it will have a point.
 
-One sentence, 21 words: by 2027 even the toaster has had enough — it
+One sentence, 19 words: by 2027 even the toaster has had enough — it
 files a formal complaint about the bread, and the joke lands on the
 quiet admission that the toaster is right.
 
